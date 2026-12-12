@@ -15,9 +15,9 @@
 | 14.10.2026 | 7 | Обобщенные линейные модели | [Слайды](./slides/3_stream/ML7-GLM-2026.pdf) |[Запись прошлых лет](https://rutube.ru/video/private/537290ae3165053478304af6f1dfb13b/?p=bWp0F2HawJb7riY0z_tmRw) |
 | 21.10.2026 | 8 | Задача классификации. Оценка качества моделей. | [Слайды](./slides/3_stream/ML8-LinCLass-2026.pdf) |[Запись прошлых лет](https://rutube.ru/video/private/7288d0cc53b2d2bb920d78f9c22916e7/?p=faI0BBm7cOOq_eGO_L-abw) |
 | 28.10.2026, 11.11.2026, 18.11.2026 | 9 | Методы опорных векторов и нелинейные модели. |[Слайды](./slides/3_stream/ML9-SVM-2026.pdf) |[Запись прошлых лет](https://rutube.ru/video/private/69b22f2d6ab00f2ff3080aed8d947c6a/?p=49HtV-MJAr91wCfeqMRHBw) [Запись прошлых лет](https://rutube.ru/video/private/4b7b5ce460626df7ac2ef4a825236e31/?p=hlcxiFs7KRRA_NkjMk-Htw)|
-| 18.11.2026, 25.11.2026 | 10 | Восстановление плотности распределения |||
-| 25.11.2026 | 11 | Байесовская классификация |||
-| 9.12.2026, 16.12.2026 | 12 | Деревья решений |||
+| 18.11.2025, 25.11.2025 | 10 | Восстановление плотности распределения | [Слайды](./slides/3_stream/ML10-KDE+EM-2026.pdf) |[Запись прошлых лет](https://rutube.ru/video/private/a279e6b906e9f80eeea2008dbafd0b78/?p=c9IcM8tOGun4V-fVdtr9CA) |
+| 25.11.2026, 9.12.2026 | 11 | Байесовская классификация | [Слайды](./slides/3_stream/ML11-Bayes-2026.pdf) |[Запись прошлых лет](https://rutube.ru/video/private/1f15644be1a1f9a76ea189d07cc054f7/?p=f5NGponym4LfOL5CrTSwSA) [Запись прошлых лет](https://rutube.ru/video/private/1a313da6934a9b8dbeaabe768006ca01/?p=o2nPJh2Jit3Px4vgxEdEwQ)|
+| 9.12.2026, 16.12.2026 | 12 | Деревья решений | [Слайды](./slides/3_stream/ML12-Tree-2026.pdf) |[Запись прошлых лет]
 | 10.02.2027 | 14 | Ансамбли |||
 | 17.02.2027, 24.02.2027, 3.03.2027 | 15 | Бустинги |||
 | 10.03.2027 | 15 | Отбор признаков |||
